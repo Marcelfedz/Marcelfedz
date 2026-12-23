@@ -75,14 +75,11 @@ AI Engineer and Mathematical Engineer in Data Science, based between Sabadell an
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Marcelfedz/cooked"><img src="https://raw.githubusercontent.com/Marcelfedz/cooked/main/cooked/assets/cooked.jpeg" width="100%" alt="cooked"></a>
-      <p><a href="https://github.com/Marcelfedz/cooked"><b>cooked</b></a><br>
-      Stop babysitting Claude. A Claude Code mod that names every terminal, shows live progress for each session and cooks a paella while the agents work.</p>
-      <sub>TypeScript · Claude Code hooks · MIT</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/icons/nodes.svg" width="28" alt="">
+    <td colspan="2" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cover-rag-dark.svg">
+        <img src="assets/cover-rag-light.svg" width="100%" alt="Multimodal RAG">
+      </picture>
       <p><b>Multimodal RAG</b> · in progress<br>
       A small, measured retrieval system over images and video, built in the open with a daily log: dataset, embeddings, evals and what actually improves recall.</p>
       <sub>Python · embeddings · evals · work in progress</sub>

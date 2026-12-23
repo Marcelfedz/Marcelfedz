@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#FFFFFF"/>
+<rect x="28" y="28" width="744" height="394" rx="18" fill="none" stroke="#D7E6F5"/>
+<text x="70" y="92" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" letter-spacing="3" fill="#5B7A99">SELECTED WORK · IN PROGRESS</text>
+<text x="70" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#172033">Multimodal RAG</text>
+<rect x="70" y="150" width="150" height="58" rx="10" fill="#F2F7FD" stroke="#D7E6F5"/><circle cx="105" cy="170" r="7" fill="none" stroke="#2F6FED" stroke-width="2"/><path d="M82 196 L112 174 L132 188 L148 177 L208 196" fill="none" stroke="#2F6FED" stroke-width="2" stroke-linejoin="round"/><path d="M220 179 C 280 179, 300 254, 356 254" fill="none" stroke="#D7E6F5" stroke-width="2"/><rect x="70" y="225" width="150" height="58" rx="10" fill="#F2F7FD" stroke="#D7E6F5"/><circle cx="145" cy="254" r="13" fill="none" stroke="#2F6FED" stroke-width="2"/><path d="M141 247 L152 254 L141 261 Z" fill="#2F6FED"/><path d="M220 254 C 280 254, 300 254, 356 254" fill="none" stroke="#D7E6F5" stroke-width="2"/><rect x="70" y="300" width="150" height="58" rx="10" fill="#F2F7FD" stroke="#D7E6F5"/><circle cx="105" cy="320" r="7" fill="none" stroke="#2F6FED" stroke-width="2"/><path d="M82 346 L112 324 L132 338 L148 327 L208 346" fill="none" stroke="#2F6FED" stroke-width="2" stroke-linejoin="round"/><path d="M220 329 C 280 329, 300 254, 356 254" fill="none" stroke="#D7E6F5" stroke-width="2"/>
+<circle cx="386" cy="214" r="7" fill="#DCEBFA" stroke="#2F6FED" stroke-width="2"/><circle cx="420" cy="254" r="7" fill="#DCEBFA" stroke="#2F6FED" stroke-width="2"/><circle cx="386" cy="294" r="7" fill="#DCEBFA" stroke="#2F6FED" stroke-width="2"/><circle cx="452" cy="224" r="7" fill="#DCEBFA" stroke="#2F6FED" stroke-width="2"/><circle cx="452" cy="284" r="7" fill="#DCEBFA" stroke="#2F6FED" stroke-width="2"/><line x1="386" y1="214" x2="420" y2="254" stroke="#D7E6F5" stroke-width="2"/><line x1="386" y1="294" x2="420" y2="254" stroke="#D7E6F5" stroke-width="2"/><line x1="420" y1="254" x2="452" y2="224" stroke="#D7E6F5" stroke-width="2"/><line x1="420" y1="254" x2="452" y2="284" stroke="#D7E6F5" stroke-width="2"/><line x1="452" y1="224" x2="452" y2="284" stroke="#D7E6F5" stroke-width="2"/>
+<path d="M466 254 C 520 254, 535 254, 578 254" fill="none" stroke="#D7E6F5" stroke-width="2"/>
+<rect x="578" y="196" width="152" height="116" rx="12" fill="#F2F7FD" stroke="#D7E6F5"/>
+<rect x="596" y="214" width="116" height="52" rx="8" fill="#DCEBFA"/>
+<circle cx="620" cy="232" r="7" fill="none" stroke="#2F6FED" stroke-width="2"/>
+<path d="M602 260 L632 238 L652 252 L668 242 L706 260" fill="none" stroke="#2F6FED" stroke-width="2" stroke-linejoin="round"/>
+<rect x="596" y="278" width="82" height="8" rx="4" fill="#D7E6F5"/>
+<rect x="596" y="292" width="56" height="8" rx="4" fill="#D7E6F5"/>
+<text x="70" y="402" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#5B7A99">images · video · embeddings · evals</text>
+<text x="730" y="402" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#2F6FED">recall@k, measured daily</text>
+</svg>
