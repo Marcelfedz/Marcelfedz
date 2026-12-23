@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#0A101F"/>
+<rect x="28" y="28" width="744" height="394" rx="18" fill="none" stroke="#25344C"/>
+<text x="70" y="92" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" letter-spacing="3" fill="#8291A8">SELECTED WORK</text>
+<text x="70" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#DDE7F5">Paperframe</text>
+
+<rect x="150" y="180" width="230" height="190" rx="8" fill="#101B30" stroke="#25344C"/>
+<rect x="176" y="206" width="150" height="10" rx="5" fill="#25344C"/>
+<rect x="176" y="230" width="178" height="12" rx="6" fill="#16324F"/>
+<rect x="176" y="254" width="160" height="10" rx="5" fill="#25344C"/>
+<path d="M196 344 L196 306 M232 344 L232 288 M268 344 L268 318 M304 344 L304 282" stroke="#4F8CC9" stroke-width="10" stroke-linecap="round"/>
+<path d="M380 275 C 440 275, 450 275, 500 275" fill="none" stroke="#25344C" stroke-width="2"/>
+<rect x="500" y="205" width="220" height="140" rx="12" fill="#101B30" stroke="#25344C"/>
+<circle cx="610" cy="268" r="28" fill="none" stroke="#4F8CC9" stroke-width="2"/>
+<path d="M601 253 L626 268 L601 283 Z" fill="#4F8CC9"/>
+<text x="70" y="402" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#8291A8">research papers · narrated video</text>
+</svg>

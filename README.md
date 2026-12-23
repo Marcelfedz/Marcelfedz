@@ -62,20 +62,26 @@ AI Engineer and Mathematical Engineer in Data Science, based between Sabadell an
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Marcelfedz/frame-everything"><img src="https://raw.githubusercontent.com/Marcelfedz/frame-everything/main/assets/readme/cover.jpg" width="100%" alt="Frame everything"></a>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cover-frame-dark.svg">
+        <img src="assets/cover-frame-light.svg" width="100%" alt="Frame everything">
+      </picture>
       <p><a href="https://github.com/Marcelfedz/frame-everything"><b>Frame everything</b></a><br>
       Research papers and GitHub repositories turned into short explainer videos on your own machine. Every claim in the script points to a page, or to a file and line, in the real source.</p>
       <sub>JavaScript · Claude Code · local voice · MIT</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Marcelfedz/paperframe"><img src="https://raw.githubusercontent.com/Marcelfedz/paperframe/main/assets/readme/hero.gif" width="100%" alt="Paperframe"></a>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cover-paper-dark.svg">
+        <img src="assets/cover-paper-light.svg" width="100%" alt="Paperframe">
+      </picture>
       <p><a href="https://github.com/Marcelfedz/paperframe"><b>Paperframe</b></a><br>
       A research paper as a narrated, animated video: the real pages on a desk, a highlighter that follows the voice, figures standing up in 3D.</p>
       <sub>JavaScript · Claude Code · arXiv · MIT</sub>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/cover-rag-dark.svg">
         <img src="assets/cover-rag-light.svg" width="100%" alt="Multimodal RAG">
@@ -83,6 +89,15 @@ AI Engineer and Mathematical Engineer in Data Science, based between Sabadell an
       <p><b>Multimodal RAG</b> · in progress<br>
       A small, measured retrieval system over images and video, built in the open with a daily log: dataset, embeddings, evals and what actually improves recall.</p>
       <sub>Python · embeddings · evals · work in progress</sub>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/cover-jarvis-dark.svg">
+        <img src="assets/cover-jarvis-light.svg" width="100%" alt="Harness, optimized">
+      </picture>
+      <p><b>Harness, optimized</b> · in progress<br>
+      A personal agent harness: a set of skills, hooks and agents that work as your own Jarvis, with evals to prove each piece earns its place.</p>
+      <sub>Claude Code · skills · hooks · agents</sub>
     </td>
   </tr>
 </table>
