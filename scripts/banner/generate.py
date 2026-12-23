@@ -44,10 +44,10 @@ SEED = 271828
 
 ROWS = [
     ("Subject", "Marcel"),
-    ("Role", "AI & Data Science Engineer"),
-    ("Org", "RocaSalvatella"),
+    ("Role", "AI Engineer"),
+    ("Cert", "Claude Certified Architect"),
     ("Origin", "Barcelona · Sabadell"),
-    ("Status", "Building + Shipping"),
+    ("Status", "Building agentic systems"),
     ("ToolChain", "Claude Code · VS Code · Git"),
     ("Core.Lang", "Python · TypeScript"),
     ("Core.Agents", "LangChain · LangGraph · Claude"),
