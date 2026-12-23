@@ -12,13 +12,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=2F6FED&center=true&vCenter=true&width=640&lines=AI+Engineer;Claude+Certified+Architect;Data+Science;Agentic+systems%2C+harnesses+%26+evals" alt="AI Engineer, Claude Certified Architect, Data Science">
 </a>
 
-<a href="https://marcelfedz.vercel.app/"><img src="assets/icons/portfolio.svg" width="18" alt=""> Portfolio</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/marcelfedz/"><img src="assets/icons/linkedin.svg" width="18" alt=""> LinkedIn</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://github.com/Marcelfedz"><img src="assets/icons/github.svg" width="18" alt=""> GitHub</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:marcelfernandez12@gmail.com"><img src="assets/icons/mail.svg" width="18" alt=""> Email</a>
+<table>
+  <tr>
+    <td align="center" width="25%"><a href="https://marcelfedz.vercel.app/"><img src="assets/icons/portfolio.svg" width="40" alt="Portfolio"><br><strong>Portfolio</strong></a></td>
+    <td align="center" width="25%"><a href="https://www.linkedin.com/in/marcelfedz/"><img src="assets/icons/linkedin.svg" width="40" alt="LinkedIn"><br><strong>LinkedIn</strong></a></td>
+    <td align="center" width="25%"><a href="https://github.com/Marcelfedz"><img src="assets/icons/github.svg" width="40" alt="GitHub"><br><strong>GitHub</strong></a></td>
+    <td align="center" width="25%"><a href="mailto:marcelfernandez12@gmail.com"><img src="assets/icons/mail.svg" width="40" alt="Email"><br><strong>Email</strong></a></td>
+  </tr>
+</table>
 
 </div>
 
