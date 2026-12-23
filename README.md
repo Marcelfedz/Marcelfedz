@@ -10,7 +10,7 @@
 <br>
 
 <a href="https://github.com/Marcelfedz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=4F8CC9&center=true&vCenter=true&width=760&lines=Marcel+Fern%C3%A1ndez+Serrano;AI+%26+Data+Science+Engineer;Agents%2C+harnesses+%26+skills+that+ship" alt="typing banner">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=4F8CC9&center=true&vCenter=true&width=760&lines=Marcel+Fern%C3%A1ndez+Serrano;AI+Engineer;Claude+Certified+Architect;Agentic+systems%2C+harnesses+%26+skills" alt="typing banner">
 </a>
 
 <br>
@@ -29,15 +29,16 @@
 
 ## This is me
 
-Hi, I'm **Marcel** — AI & Data Science Engineer at [RocaSalvatella](https://www.rocasalvatella.com), based between Sabadell and Barcelona.
-I design and build agentic systems for clients, then turn what works into reusable harnesses, skills, and StartKits.
+Hi, I'm **Marcel** — AI Engineer and Mathematical Engineer in Data Science, based between Sabadell and Barcelona.
+I build agentic systems that ship: Claude-based agents, harnesses, skills, and the evals that prove they work.
 
-- 🏢 **AI & Data Science Engineer at RocaSalvatella** — agentic solutions, harnesses, and skills for client engagements, plus personal build/research on the side.
-- 🤖 Deep in **Claude Code**: skills, commands, hooks, and MCP servers as the delivery layer for client work.
+- 🏅 **Claude Certified Architect** — I design Claude Code workflows, subagents, skills, hooks, and MCP servers as a delivery layer, not a demo.
+- 🤖 **Agentic systems**: orchestrators, multi-agent software factories, spec-driven development, and tools that let agents work on real codebases.
+- 🧪 **Harnesses & evals**: prompt audits, trajectory evaluation, guardrails, and measuring agents by cost per accepted task, not vibes.
 - 🔗 **LangChain / LangGraph** for orchestration, **FastAPI** + **React/Next.js** for the systems around the agents, **Azure** for where it runs.
 - 🎓 Mathematical Engineer — I like the work to be provably correct before it's demoed.
 - 🌍 Working across Spanish, Catalan, and English.
-- 💬 Talk to me about **agent harness design** or **spec-driven delivery for client AI work** and you'll have my full attention.
+- 💬 Talk to me about **agent harness design**, **Claude Code architecture**, or **spec-driven delivery** and you'll have my full attention.
 
 <br>
 
